@@ -1,0 +1,238 @@
+{
+  "all_results": [
+    {
+      "timestamp": "2026-01-04T20:26:04.282433",
+      "individual_id": "gen_0_ind_0",
+      "params": {
+        "batch_size": 32,
+        "lr0": 0.0005543297155875805,
+        "epochs": 272,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.9087815829236058,
+        "weight_decay": 0.00038559539854573935,
+        "warmup_epochs": 5,
+        "mosaic": 0.8929491034273256,
+        "iou_t": 0.2426844740926705
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.57773,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.17331899999999997
+    },
+    {
+      "timestamp": "2026-01-04T20:52:21.656309",
+      "individual_id": "gen_0_ind_1",
+      "params": {
+        "batch_size": 32,
+        "lr0": 0.002661494403366809,
+        "epochs": 204,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.830363506251196,
+        "weight_decay": 0.000409956104252219,
+        "warmup_epochs": 5,
+        "mosaic": 0.6240172847309693,
+        "iou_t": 0.19243599130580485
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.59565,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.178695
+    },
+    {
+      "timestamp": "2026-01-04T21:21:42.679511",
+      "individual_id": "gen_0_ind_2",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.004367669696129793,
+        "epochs": 195,
+        "optimizer": "Adam",
+        "imgsz": 512,
+        "momentum": 0.8742281365065395,
+        "weight_decay": 0.0004336821128099256,
+        "warmup_epochs": 1,
+        "mosaic": 0.760702770410856,
+        "iou_t": 0.16801220857752933
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.59118,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.177354
+    },
+    {
+      "timestamp": "2026-01-04T21:38:06.315385",
+      "individual_id": "gen_0_ind_3",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.00880221750036366,
+        "epochs": 240,
+        "optimizer": "SGD",
+        "imgsz": 640,
+        "momentum": 0.8014379911988789,
+        "weight_decay": 0.0008456804104797818,
+        "warmup_epochs": 2,
+        "mosaic": 0.5593155010910058,
+        "iou_t": 0.17697040614966708
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.58603,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.17580900000000002
+    },
+    {
+      "timestamp": "2026-01-04T21:42:07.954889",
+      "individual_id": "gen_1_ind_0",
+      "params": {
+        "batch_size": 32,
+        "lr0": 0.002661494403366809,
+        "epochs": 204,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.830363506251196,
+        "weight_decay": 0.000409956104252219,
+        "warmup_epochs": 5,
+        "mosaic": 0.6240172847309693,
+        "iou_t": 0.19243599130580485
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.023616,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.0070848000000000005
+    },
+    {
+      "timestamp": "2026-01-04T21:46:11.493708",
+      "individual_id": "gen_1_ind_1",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.004367669696129793,
+        "epochs": 195,
+        "optimizer": "Adam",
+        "imgsz": 512,
+        "momentum": 0.8742281365065395,
+        "weight_decay": 0.00037424868500393117,
+        "warmup_epochs": 1,
+        "mosaic": 0.8232084493477362,
+        "iou_t": 0.16801220857752933
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.25427,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.076281
+    },
+    {
+      "timestamp": "2026-01-04T21:50:15.172492",
+      "individual_id": "gen_1_ind_2",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.004367669696129793,
+        "epochs": 195,
+        "optimizer": "Adam",
+        "imgsz": 512,
+        "momentum": 0.8742281365065395,
+        "weight_decay": 0.0004336821128099256,
+        "warmup_epochs": 2,
+        "mosaic": 0.760702770410856,
+        "iou_t": 0.17357919278304457
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.30328,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.090984
+    },
+    {
+      "timestamp": "2026-01-04T21:54:15.930075",
+      "individual_id": "gen_2_ind_0",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.004367669696129793,
+        "epochs": 195,
+        "optimizer": "Adam",
+        "imgsz": 512,
+        "momentum": 0.8742281365065395,
+        "weight_decay": 0.0004336821128099256,
+        "warmup_epochs": 2,
+        "mosaic": 0.760702770410856,
+        "iou_t": 0.17357919278304457
+      },
+      "metrics": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP50": 0.0,
+        "mAP50_95": 0.30865,
+        "box_loss": 0.0,
+        "obj_loss": 0.0,
+        "cls_loss": 0.0
+      },
+      "fitness": 0.092595
+    }
+  ],
+  "best_result": {
+    "timestamp": "2026-01-04T20:52:21.656309",
+    "individual_id": "gen_0_ind_1",
+    "params": {
+      "batch_size": 32,
+      "lr0": 0.002661494403366809,
+      "epochs": 204,
+      "optimizer": "AdamW",
+      "imgsz": 512,
+      "momentum": 0.830363506251196,
+      "weight_decay": 0.000409956104252219,
+      "warmup_epochs": 5,
+      "mosaic": 0.6240172847309693,
+      "iou_t": 0.19243599130580485
+    },
+    "metrics": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP50": 0.0,
+      "mAP50_95": 0.59565,
+      "box_loss": 0.0,
+      "obj_loss": 0.0,
+      "cls_loss": 0.0
+    },
+    "fitness": 0.178695
+  }
+}

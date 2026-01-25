@@ -1,0 +1,76 @@
+
+# YOLOv5训练路径配置
+yolov5:
+  train_script: 'C:\Users\11364\Desktop\yolo\yolov5\train.py'
+  data_yaml: 'C:\Users\11364\Desktop\yolo\yolov5\data\fire.yaml'
+  weights: 'yolov5s.pt'  # 预训练权重
+  project: 'runs/train'  # 结果保存路径
+  device: '0'  # GPU编号
+
+# 超参数搜索空间
+parameters:
+  # 批量大小 
+  batch_size:
+    type: 'discrete'
+    values: [16, 32, 48, 64]
+  
+  # 学习率
+  lr0:
+    type: 'continuous'
+    min: 0.0001
+    max: 0.01
+    log_scale: true  # 对数尺度采样
+  
+  # 训练轮数
+  epochs:
+    type: 'integer'
+    min: 100
+    max: 300
+  
+  # 优化器
+  optimizer:
+    type: 'categorical'
+    values: ['SGD', 'Adam', 'AdamW']
+  
+  # 图像尺寸
+  imgsz:
+    type: 'discrete'
+    values: [512, 640]
+  
+  # 动量
+  momentum:
+    type: 'continuous'
+    min: 0.8
+    max: 0.95
+  
+  # 权重衰减
+  weight_decay:
+    type: 'continuous'
+    min: 0.0001
+    max: 0.001
+    log_scale: true
+  
+  # 预热轮数
+  warmup_epochs:
+    type: 'integer'
+    min: 1
+    max: 5
+  
+  # 数据增强 - Mosaic概率
+  mosaic:
+    type: 'continuous'
+    min: 0.5
+    max: 1.0
+  
+  # IOU阈值
+  iou_t:
+    type: 'continuous'
+    min: 0.15
+    max: 0.25
+
+# 固定参数（不进行优化）
+fixed_params:
+  workers: 8
+  cache: true  # 缓存数据加速训练
+  patience: 50  # early stopping耐心值
+  save_period: -1  # 不保存中间权重

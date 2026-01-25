@@ -1,0 +1,53 @@
+# 遗传算法配置
+
+
+# 种群参数
+population:
+  size: 12  # 种群大小
+  init_method: 'random'  # 初始化方法: random/latin_hypercube
+
+# 进化参数
+evolution:
+  generations: 20  # 最大进化代数
+  early_stopping: 5  # 连续N代无改进则停止
+  
+# 选择策略
+selection:
+  method: 'tournament'  # tournament/roulette/rank
+  tournament_size: 3  # 锦标赛大小
+  elite_size: 2  # 精英保留数量
+
+# 交叉策略
+crossover:
+  rate: 0.8  # 交叉概率
+  method: 'uniform'  # uniform/single_point/two_point
+
+# 变异策略
+mutation:
+  rate: 0.2  # 变异概率
+  method: 'adaptive'  # adaptive/gaussian/uniform
+  adaptive_params:
+    init_sigma: 0.3  # 初始变异强度
+    min_sigma: 0.05  # 最小变异强度
+    decay_rate: 0.9  # 衰减率
+
+# 适应度函数权重（主要关注精度）
+fitness:
+  weights:
+    mAP50: 0.5      # mAP@0.5权重
+    mAP50_95: 0.3   # mAP@0.5:0.95权重
+    precision: 0.1  # 精确率权重
+    recall: 0.1     # 召回率权重
+  
+  # 惩罚项（可选）
+  penalties:
+    enable: false
+    long_training_time: 0.0  # 训练时间惩罚
+    high_memory: 0.0  # 显存占用惩罚
+
+# 训练加速配置
+acceleration:
+  quick_eval: true  # 快速评估（使用较少epoch验证差的个体）
+  quick_eval_epochs: 30  # 快速评估的epoch数
+  quick_eval_threshold: 0.3  # 适应度低于此阈值使用快速评估
+  pretrain_weights: true  # 使用预训练权重

@@ -1,0 +1,202 @@
+{
+  "all_results": [
+    {
+      "timestamp": "2026-01-04T19:34:09.961755",
+      "individual_id": "gen_0_ind_0",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.001950765445212332,
+        "epochs": 298,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.0009989717741330528,
+        "warmup_epochs": 4,
+        "mosaic": 0.9773991815429718,
+        "iou_t": 0.23820913339659464
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:18.093995",
+      "individual_id": "gen_0_ind_1",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.00010856817327582207,
+        "epochs": 280,
+        "optimizer": "AdamW",
+        "imgsz": 640,
+        "momentum": 0.8016944124719826,
+        "weight_decay": 0.0008805615655422441,
+        "warmup_epochs": 1,
+        "mosaic": 0.9152022970354688,
+        "iou_t": 0.19603587635797004
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:26.291748",
+      "individual_id": "gen_0_ind_2",
+      "params": {
+        "batch_size": 16,
+        "lr0": 0.0012729972594473593,
+        "epochs": 237,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.8627953872396761,
+        "weight_decay": 0.00019269209248282248,
+        "warmup_epochs": 1,
+        "mosaic": 0.5325119323945096,
+        "iou_t": 0.17246497819324788
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:34.457168",
+      "individual_id": "gen_0_ind_3",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.00010995471729106591,
+        "epochs": 155,
+        "optimizer": "SGD",
+        "imgsz": 640,
+        "momentum": 0.9367958427491445,
+        "weight_decay": 0.0004864440213345089,
+        "warmup_epochs": 1,
+        "mosaic": 0.6039447477847015,
+        "iou_t": 0.23529405938615505
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:42.819118",
+      "individual_id": "gen_1_ind_0",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.001950765445212332,
+        "epochs": 298,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.0009989717741330528,
+        "warmup_epochs": 4,
+        "mosaic": 0.9773991815429718,
+        "iou_t": 0.23820913339659464
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:50.964906",
+      "individual_id": "gen_1_ind_1",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.001950765445212332,
+        "epochs": 155,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.9367958427491445,
+        "weight_decay": 0.0004864440213345089,
+        "warmup_epochs": 4,
+        "mosaic": 0.9773991815429718,
+        "iou_t": 0.23820913339659464
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:34:58.967574",
+      "individual_id": "gen_1_ind_2",
+      "params": {
+        "batch_size": 32,
+        "lr0": 0.00010995471729106591,
+        "epochs": 300,
+        "optimizer": "SGD",
+        "imgsz": 640,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.001,
+        "warmup_epochs": 1,
+        "mosaic": 0.6039447477847015,
+        "iou_t": 0.23529405938615505
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:35:06.723676",
+      "individual_id": "gen_2_ind_0",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.001950765445212332,
+        "epochs": 298,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.0009989717741330528,
+        "warmup_epochs": 4,
+        "mosaic": 0.9773991815429718,
+        "iou_t": 0.23820913339659464
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:35:14.813026",
+      "individual_id": "gen_2_ind_1",
+      "params": {
+        "batch_size": 32,
+        "lr0": 0.001950765445212332,
+        "epochs": 298,
+        "optimizer": "AdamW",
+        "imgsz": 512,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.001,
+        "warmup_epochs": 1,
+        "mosaic": 0.9773991815429718,
+        "iou_t": 0.23820913339659464
+      },
+      "metrics": {},
+      "fitness": 0.0
+    },
+    {
+      "timestamp": "2026-01-04T19:35:22.589144",
+      "individual_id": "gen_2_ind_2",
+      "params": {
+        "batch_size": 64,
+        "lr0": 0.00010995471729106591,
+        "epochs": 300,
+        "optimizer": "SGD",
+        "imgsz": 512,
+        "momentum": 0.8994813595627068,
+        "weight_decay": 0.0009989717741330528,
+        "warmup_epochs": 4,
+        "mosaic": 0.6039447477847015,
+        "iou_t": 0.23529405938615505
+      },
+      "metrics": {},
+      "fitness": 0.0
+    }
+  ],
+  "best_result": {
+    "timestamp": "2026-01-04T19:34:09.961755",
+    "individual_id": "gen_0_ind_0",
+    "params": {
+      "batch_size": 64,
+      "lr0": 0.001950765445212332,
+      "epochs": 298,
+      "optimizer": "AdamW",
+      "imgsz": 512,
+      "momentum": 0.8994813595627068,
+      "weight_decay": 0.0009989717741330528,
+      "warmup_epochs": 4,
+      "mosaic": 0.9773991815429718,
+      "iou_t": 0.23820913339659464
+    },
+    "metrics": {},
+    "fitness": 0.0
+  }
+}

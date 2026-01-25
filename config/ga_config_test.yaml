@@ -1,0 +1,50 @@
+# 快速测试配置：用于验证工具是否正常工作
+
+
+# 种群参数
+population:
+  size: 4  # 仅4个个体（正常是12）
+  init_method: 'random'
+
+# 进化参数
+evolution:
+  generations: 3  # 仅3代（正常是20）
+  early_stopping: 2
+  
+# 选择策略
+selection:
+  method: 'tournament'
+  tournament_size: 2
+  elite_size: 1
+
+# 交叉策略
+crossover:
+  rate: 0.8
+  method: 'uniform'
+
+# 变异策略
+mutation:
+  rate: 0.2
+  method: 'adaptive'
+  adaptive_params:
+    init_sigma: 0.3
+    min_sigma: 0.05
+    decay_rate: 0.9
+
+# 适应度函数权重
+fitness:
+  weights:
+    mAP50: 0.5
+    mAP50_95: 0.3
+    precision: 0.1
+    recall: 0.1
+  
+  penalties:
+    enable: false
+
+# 训练加速配置
+acceleration:
+  quick_eval: true
+  quick_eval_epochs: 10  # 快速测试仅10个epoch
+  quick_eval_threshold: 0.3
+  pretrain_weights: true

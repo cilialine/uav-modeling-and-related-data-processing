@@ -1,0 +1,47 @@
+# 粒子群优化算法配置
+
+
+# 粒子群参数
+swarm:
+  size: 10  # 粒子数量
+  init_method: 'random'  # 初始化方法
+
+# 迭代参数
+iteration:
+  max_iterations: 15  # 最大迭代次数
+  early_stopping: 4  # 连续N次无改进则停止
+
+# PSO核心参数
+pso_params:
+  w: 0.7  # 惯性权重
+  c1: 1.5  # 个体学习因子
+  c2: 1.5  # 全局学习因子
+  
+  # 自适应权重
+  adaptive_w: true
+  w_min: 0.4
+  w_max: 0.9
+
+# 速度限制
+velocity:
+  max_velocity_ratio: 0.2  # 最大速度为搜索空间的比例
+
+# 适应度函数权重（与GA相同）
+fitness:
+  weights:
+    mAP50: 0.5
+    mAP50_95: 0.3
+    precision: 0.1
+    recall: 0.1
+  
+  penalties:
+    enable: false
+    long_training_time: 0.0
+    high_memory: 0.0
+
+# 训练加速配置
+acceleration:
+  quick_eval: true
+  quick_eval_epochs: 30
+  quick_eval_threshold: 0.3
+  pretrain_weights: true
